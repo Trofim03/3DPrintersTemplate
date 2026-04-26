@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>TestResearch</defName>
+    <label>test</label>
+    <description>test</description>
+    
+    <baseCost>1500</baseCost>
+    
+    <techLevel>Industrial</techLevel>
+    
+    <prerequisites>
+      <li>Electricity</li>
+    </prerequisites>
+
+    <tab>_3DPrintersTab</tab>
+    
+    <researchViewX>1</researchViewX>
+    <researchViewY>1</researchViewY>
+
+  </ResearchProjectDef>
+</Defs>

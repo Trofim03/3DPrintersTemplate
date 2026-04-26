@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Mod Name</name>
+    <author>Your Name</author>
+    <packageId>YourName.ModName</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <description>
+        Your Description
+
+        Dont Forget about Preview.png and ModIcon.png
+    </description>
+</ModMetaData>

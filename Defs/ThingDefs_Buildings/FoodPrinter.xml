@@ -1,0 +1,72 @@
+<!-- Config for buildings (Printers) -->
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>PrinterDef</defName>
+    <label>PrinterName</label>
+    <description>Printer Desc</description>
+    <thingClass>_3DPrinters.Building_AutoProcessor</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <!-- Change your texture path -->
+      <texPath>Buildings/PrinterName/PrinterName</texPath>
+      <!-- 4 png textures (north/south/west/east) (PrinterName_south.png etc.) -->
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <!-- Cost for build -->
+    <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <Mass>40</Mass>
+      <!-- Build time -->
+      <WorkToBuild>5000</WorkToBuild>
+    </statBases>
+    <designationCategory>_3DPrinters</designationCategory>
+      <!-- 
+      Firefighter	Тушение пожаров
+      Patient	Пациент
+      Doctor	Врач
+      PatientBedRest	Постельный режим
+      Flicker	Переключение
+      Warden	Надзиратель
+      Handling	Животноводство
+      Cooking	Готовка
+      Hunting	Охота
+      Construction	Строительство
+      Growing	Растениеводство
+      Mining	Горное дело
+      PlantCutting	Вырубка растений
+      Smithing	Кузнечное дело
+      Tailoring	Портняжное дело
+      Art	Искусство
+      Crafting	Ремесло
+      Hauling	Переноска
+      Cleaning	Уборка
+      Research	Исследование
+      -->
+    <comps>
+      <li Class="_3DPrinters.CompProperties_AutoProcessor">
+        <baseWorkAmount>4000</baseWorkAmount>
+        <requiredWorkType>Cooking</requiredWorkType>
+        <supportedRecipes>
+          <!-- Recipes list from RecipesDef -->
+          <li>TestRecipe</li>
+        </supportedRecipes>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>TestResearch</researchPrerequisite>
+    </recipeMaker>
+    <researchPrerequisites>
+      <li>TestResearch</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

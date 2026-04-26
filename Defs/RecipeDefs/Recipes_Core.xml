@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>TestRecipe</defName>
+    <label>TestRecipe</label>
+    <description>TestRecipe Desc</description>
+    <jobString>Processing TestRecipe</jobString>
+    <workAmount>1200</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>FoodRaw</li>
+          </categories>
+        </filter>
+        <count>0.7</count>
+      </li>
+    </ingredients>
+    <products>
+      <TestRecipeResult>1</TestRecipeResult>
+    </products>
+  </RecipeDef>
+</Defs>
